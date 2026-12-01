@@ -4,28 +4,28 @@ Interested in developing reliable AI systems through machine learning and data-d
 <br>
 
 ## 🧑🏻‍🎓 Education
-- B.S. in Software Convergence · Seoul Women's University · 2020.03 ~ 2025.08
+- B.S. in Software Convergence · Seoul Women's University · Mar. 2020 ~ Aug. 2025
   
 <br>
 
 ## 💻 Experience
 - Research Intern, AI Security Lab · Ewha Womans Univ · Aug. 2026 ~ present
-- Researcher · Intelligent Convergence Software Research Center, Korea Electronics Technology Institute (KETI) · 2025.06 ~ 2025.12
+- Researcher · Intelligent Convergence Software Research Center, Korea Electronics Technology Institute (KETI) · Jun. 2025 ~ Dec. 2025
 
-- 우리FIS Academy AI Engineering · 2024.12 ~ 2025.05
+- 우리FIS Academy AI Engineering · Dec. 2024 ~ May. 2025
 
-- BDA 8th Cohort – Data Analysis & Preprocessing Track · 2024.02 ~ 2024.09
+- BDA 8th Cohort – Data Analysis & Preprocessing Track · Feb. 2024 ~ Sep. 2024
 
-- TAVE 10th Cohort – University Student IT Association · 2022.09 ~ 2023.01
+- TAVE 10th Cohort – University Student IT Association · Sep. 2022 ~ Jan. 2023
 
 <br>
 
 ## 🏆 Awards
-- Bronze Prize, 2024 Graduation Project Exhibition @ Dept. of Software Convergence, Seoul Women's University · 2024.12
+- Bronze Prize, 2024 Graduation Project Exhibition @ Dept. of Software Convergence, Seoul Women's University · Dec. 2024
 
-- Outstanding Paper Award, 2024 IIBC Conference @ The Korean Institute of Internet, Broadcasting and Communication · 2024.11
+- Outstanding Paper Award, 2024 IIBC Conference @ The Korean Institute of Internet, Broadcasting and Communication · Nov. 2024
 
-- Encouragement Award, Data Analysis Project (2nd Term) @ IT Union Club TAVE · 2023.01
+- Encouragement Award, Data Analysis Project (2nd Term) @ IT Union Club TAVE · Jan. 2023
 
 <br>
 
