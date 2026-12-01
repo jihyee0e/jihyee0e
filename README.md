@@ -1,7 +1,5 @@
 Hi 👋 <br>
-I love building things with data and exploring how AI can make everyday life easier. <br>
-I'm especially interested in machine learning, visualization, and turning ideas into real projects. <br>
-Currently exploring the intersection of AI, data analytics, and digital forensics/security.
+Interested in developing reliable AI systems through machine learning and data-driven approaches. <br> Currently exploring trustworthy AI and AI security.
 
 <br>
 
